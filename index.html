@@ -1,0 +1,1830 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Автовышка жалдау — Hyundai HD 78 | Ayza Lift</title>
+  <meta name="description"
+    content="Hyundai HD 78 автовышкасын жалдаңыз! 18–22м биіктік. Тәулік бойы қызмет. ☎ 87076465902" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* ─────────────────────────────────────────
+   TOKENS
+───────────────────────────────────────── */
+    :root {
+      --ink: #05101f;
+      --navy: #0a1628;
+      --navy2: #0e1f3a;
+      --navy3: #152c52;
+      --gold: #f0a500;
+      --gold2: #ffbf3c;
+      --gold3: #ffe08a;
+      --white: #ffffff;
+      --muted: #8aa0bf;
+      --text: #c8d6ea;
+      --green: #25d366;
+      --green2: #12a64e;
+      --r: 16px;
+      --r2: 24px;
+      --glow: 0 0 40px rgba(240, 165, 0, .18);
+    }
+
+    /* ─────────────────────────────────────────
+   RESET
+───────────────────────────────────────── */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      overflow-x: hidden;
+      line-height: 1.65
+    }
+
+    img {
+      display: block;
+      max-width: 100%
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      font-family: inherit
+    }
+
+    ::-webkit-scrollbar {
+      width: 5px
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--ink)
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--gold);
+      border-radius: 3px
+    }
+
+    /* ─────────────────────────────────────────
+   NOISE TEXTURE OVERLAY
+───────────────────────────────────────── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+      opacity: .4;
+    }
+
+    /* ─────────────────────────────────────────
+   NAVBAR
+───────────────────────────────────────── */
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 0 5%;
+      transition: background .4s, backdrop-filter .4s, box-shadow .4s;
+    }
+
+    #nav.stuck {
+      background: rgba(5, 16, 31, .88);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, .06);
+    }
+
+    .nav-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 14px
+    }
+
+    .logo-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      color: var(--navy);
+      box-shadow: 0 4px 20px rgba(240, 165, 0, .35);
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      font-size: 1rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--white)
+    }
+
+    .logo-text span {
+      color: var(--gold)
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 36px
+    }
+
+    .nav-links a {
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .6px;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color .25s;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      border-radius: 2px;
+      transition: width .25s;
+    }
+
+    .nav-links a:hover {
+      color: var(--white)
+    }
+
+    .nav-links a:hover::after {
+      width: 100%
+    }
+
+    .nav-call {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--navy);
+      font-weight: 800;
+      font-size: .82rem;
+      padding: 11px 24px;
+      border-radius: 50px;
+      box-shadow: 0 4px 20px rgba(240, 165, 0, .3);
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .nav-call:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(240, 165, 0, .5)
+    }
+
+    .burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer
+    }
+
+    .burger span {
+      width: 24px;
+      height: 2px;
+      background: var(--gold);
+      border-radius: 2px;
+      transition: .3s
+    }
+
+    /* ─────────────────────────────────────────
+   MOBILE DRAWER
+───────────────────────────────────────── */
+    #drawer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(5, 16, 31, .97);
+      backdrop-filter: blur(24px);
+      padding: 100px 30px 40px;
+      flex-direction: column;
+      gap: 24px;
+      transform: translateX(100%);
+      transition: transform .4s cubic-bezier(.4, 0, .2, 1);
+    }
+
+    #drawer.open {
+      display: flex;
+      transform: translateX(0)
+    }
+
+    #drawer a {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+      transition: color .2s
+    }
+
+    #drawer a:hover {
+      color: var(--gold)
+    }
+
+    .drawer-call {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--navy);
+      font-weight: 800;
+      padding: 18px;
+      border-radius: var(--r2);
+      font-size: 1.1rem;
+    }
+
+    /* ─────────────────────────────────────────
+   HERO
+───────────────────────────────────────── */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    /* layered background */
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: url('truck.jpg') center 40%/cover no-repeat;
+    }
+
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(5, 16, 31, .95) 0%, rgba(5, 16, 31, .7) 60%, rgba(5, 16, 31, .3) 100%);
+    }
+
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 20% 50%, rgba(240, 165, 0, .07) 0%, transparent 70%);
+    }
+
+    /* diagonal accent */
+    .hero-diagonal {
+      position: absolute;
+      right: 0;
+      top: 0;
+      bottom: 0;
+      width: 45%;
+      z-index: 1;
+      background: linear-gradient(270deg, rgba(240, 165, 0, .04), transparent);
+      clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1280px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 5%;
+      padding-top: 100px;
+      padding-bottom: 60px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(240, 165, 0, .1);
+      border: 1px solid rgba(240, 165, 0, .3);
+      color: var(--gold);
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 8px 20px;
+      border-radius: 50px;
+      margin-bottom: 32px;
+      animation: fadeDown .8s both;
+    }
+
+    .hero-h1 {
+      font-size: clamp(2.6rem, 6.5vw, 5.2rem);
+      font-weight: 900;
+      line-height: 1.07;
+      letter-spacing: -1px;
+      margin-bottom: 28px;
+      animation: fadeUp .9s .1s both;
+      max-width: 680px;
+    }
+
+    .hero-h1 em {
+      font-style: normal;
+      background: linear-gradient(90deg, var(--gold), var(--gold3));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-p {
+      font-size: 1.1rem;
+      color: var(--text);
+      max-width: 520px;
+      font-weight: 400;
+      margin-bottom: 44px;
+      animation: fadeUp .9s .2s both;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      animation: fadeUp .9s .3s both;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 17px 36px;
+      border-radius: 50px;
+      box-shadow: 0 6px 28px rgba(240, 165, 0, .4);
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(240, 165, 0, .6)
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      background: linear-gradient(135deg, var(--green), var(--green2));
+      color: #fff;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 17px 36px;
+      border-radius: 50px;
+      box-shadow: 0 6px 28px rgba(37, 211, 102, .3);
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .btn-wa:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(37, 211, 102, .55)
+    }
+
+    /* hero stats row */
+    .hero-stats {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 2;
+      background: rgba(5, 16, 31, .7);
+      backdrop-filter: blur(16px);
+      border-top: 1px solid rgba(255, 255, 255, .06);
+    }
+
+    .hero-stats-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 5%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      divide-x: 1px solid rgba(255, 255, 255, .08);
+    }
+
+    .stat {
+      padding: 22px 0;
+      text-align: center;
+      border-right: 1px solid rgba(255, 255, 255, .07);
+    }
+
+    .stat:last-child {
+      border-right: none
+    }
+
+    .stat-n {
+      font-size: 1.9rem;
+      font-weight: 900;
+      background: linear-gradient(90deg, var(--gold), var(--gold2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .stat-l {
+      font-size: .72rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 4px;
+      letter-spacing: .5px
+    }
+
+    /* ─────────────────────────────────────────
+   SHARED SECTION
+───────────────────────────────────────── */
+    .section {
+      padding: 110px 5%
+    }
+
+    .section-center {
+      text-align: center
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold);
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow i {
+      font-size: .65rem
+    }
+
+    .section-h2 {
+      font-size: clamp(1.9rem, 4vw, 3.2rem);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -.5px;
+      margin-bottom: 18px;
+    }
+
+    .section-lead {
+      font-size: 1rem;
+      color: var(--text);
+      max-width: 600px;
+      margin-bottom: 70px
+    }
+
+    .section-center .section-lead {
+      margin-left: auto;
+      margin-right: auto
+    }
+
+    /* ─────────────────────────────────────────
+   SERVICES GRID
+───────────────────────────────────────── */
+    .svc-bg {
+      background: var(--navy2)
+    }
+
+    .svc-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      border-radius: var(--r2);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, .06);
+    }
+
+    .svc-item {
+      background: rgba(255, 255, 255, .025);
+      padding: 44px 36px;
+      transition: background .3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .svc-item::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(240, 165, 0, .07), transparent);
+      opacity: 0;
+      transition: opacity .35s;
+    }
+
+    .svc-item:hover {
+      background: rgba(255, 255, 255, .05)
+    }
+
+    .svc-item:hover::before {
+      opacity: 1
+    }
+
+    .svc-num {
+      font-size: 3.5rem;
+      font-weight: 900;
+      color: rgba(240, 165, 0, .08);
+      line-height: 1;
+      margin-bottom: 20px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .svc-icon {
+      margin-bottom: 18px
+    }
+
+    .svc-icon i {
+      font-size: 1.8rem;
+      color: var(--gold);
+      transition: transform .35s;
+    }
+
+    .svc-item:hover .svc-icon i {
+      transform: scale(1.2) rotate(-5deg)
+    }
+
+    .svc-item h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 10px
+    }
+
+    .svc-item p {
+      font-size: .875rem;
+      color: var(--text);
+      line-height: 1.65
+    }
+
+    /* ─────────────────────────────────────────
+   ABOUT / SPECS
+───────────────────────────────────────── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .spec-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .spec-box {
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(255, 255, 255, .07);
+      border-radius: var(--r);
+      padding: 24px 22px;
+      transition: border-color .3s, transform .3s;
+    }
+
+    .spec-box:hover {
+      border-color: rgba(240, 165, 0, .3);
+      transform: translateY(-3px)
+    }
+
+    .spec-v {
+      font-size: 1.65rem;
+      font-weight: 900;
+      background: linear-gradient(90deg, var(--gold), var(--gold2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .spec-k {
+      font-size: .75rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin-top: 5px;
+      letter-spacing: .5px
+    }
+
+    /* Photo mosaic — FIXED */
+    .mosaic {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 300px 300px;
+      gap: 12px;
+      border-radius: var(--r2);
+      overflow: hidden;
+    }
+
+    .mosaic-big {
+      grid-row: 1/3
+    }
+
+    /* left tall card */
+    .mosaic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform .6s ease;
+    }
+
+    .mosaic .mosaic-wrap {
+      overflow: hidden;
+      border-radius: var(--r);
+      position: relative;
+    }
+
+    .mosaic .mosaic-wrap:hover img {
+      transform: scale(1.06)
+    }
+
+    .mosaic .mosaic-cap {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 14px 18px;
+      background: linear-gradient(to top, rgba(5, 16, 31, .8), transparent);
+      font-size: .78rem;
+      font-weight: 700;
+      color: var(--gold);
+      opacity: 0;
+      transition: opacity .35s;
+    }
+
+    .mosaic .mosaic-wrap:hover .mosaic-cap {
+      opacity: 1
+    }
+
+    /* ─────────────────────────────────────────
+   GALLERY (full width)
+───────────────────────────────────────── */
+    .gal-bg {
+      background: var(--ink)
+    }
+
+    .gal-strip {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: 400px;
+      gap: 12px;
+      border-radius: var(--r2);
+      overflow: hidden;
+    }
+
+    .gal-cell {
+      overflow: hidden;
+      position: relative;
+      border-radius: var(--r)
+    }
+
+    .gal-cell img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform .6s ease;
+      display: block;
+    }
+
+    .gal-cell:hover img {
+      transform: scale(1.06)
+    }
+
+    .gal-label {
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      z-index: 1;
+      background: rgba(5, 16, 31, .7);
+      backdrop-filter: blur(8px);
+      color: var(--gold);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 7px 16px;
+      border-radius: 50px;
+      border: 1px solid rgba(240, 165, 0, .25);
+      opacity: 0;
+      transition: opacity .35s;
+    }
+
+    .gal-cell:hover .gal-label {
+      opacity: 1
+    }
+
+    /* ─────────────────────────────────────────
+   ADVANTAGES
+───────────────────────────────────────── */
+    .adv-bg {
+      background: var(--navy2)
+    }
+
+    .adv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .adv-card {
+      background: rgba(255, 255, 255, .03);
+      border: 1px solid rgba(255, 255, 255, .07);
+      border-radius: var(--r2);
+      padding: 44px 36px;
+      position: relative;
+      overflow: hidden;
+      transition: transform .35s, border-color .35s, box-shadow .35s;
+    }
+
+    .adv-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--gold2));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s;
+    }
+
+    .adv-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(240, 165, 0, .2);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, .4)
+    }
+
+    .adv-card:hover::after {
+      transform: scaleX(1)
+    }
+
+    .adv-ico {
+      width: 66px;
+      height: 66px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(240, 165, 0, .15), rgba(240, 165, 0, .04));
+      border: 1px solid rgba(240, 165, 0, .2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.7rem;
+      color: var(--gold);
+      margin-bottom: 26px;
+      transition: transform .35s;
+    }
+
+    .adv-card:hover .adv-ico {
+      transform: rotate(-8deg) scale(1.1)
+    }
+
+    .adv-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 12px
+    }
+
+    .adv-card p {
+      font-size: .875rem;
+      color: var(--text);
+      line-height: 1.7
+    }
+
+    /* ─────────────────────────────────────────
+   CONTACT / CTA
+───────────────────────────────────────── */
+    .cta-bg {
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-bg::before {
+      content: '';
+      position: absolute;
+      top: -200px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      height: 800px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(240, 165, 0, .06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .contact-items {
+      display: flex;
+      flex-direction: column;
+      gap: 16px
+    }
+
+    .c-card {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(255, 255, 255, .07);
+      border-radius: var(--r2);
+      padding: 26px 30px;
+      transition: transform .3s, border-color .3s, box-shadow .3s;
+    }
+
+    .c-card:hover {
+      transform: translateX(8px);
+      border-color: rgba(240, 165, 0, .3);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, .3);
+    }
+
+    .c-card.wa-c:hover {
+      border-color: rgba(37, 211, 102, .4)
+    }
+
+    .c-card.ig-c:hover {
+      border-color: rgba(193, 53, 132, .4)
+    }
+
+    .c-ico {
+      width: 58px;
+      height: 58px;
+      border-radius: 15px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+    }
+
+    .ico-phn {
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--navy)
+    }
+
+    .ico-wa {
+      background: linear-gradient(135deg, #25d366, #12a64e);
+      color: #fff
+    }
+
+    .ico-ig {
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      color: #fff
+    }
+
+    .ico-clk {
+      background: rgba(240, 165, 0, .1);
+      border: 1px solid rgba(240, 165, 0, .2);
+      color: var(--gold)
+    }
+
+    .c-info h4 {
+      font-size: .68rem;
+      color: var(--muted);
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 6px
+    }
+
+    .c-info p {
+      font-size: 1.08rem;
+      font-weight: 700
+    }
+
+    /* Big CTA box */
+    .cta-box {
+      background: linear-gradient(135deg, rgba(240, 165, 0, .1), rgba(240, 165, 0, .03));
+      border: 1px solid rgba(240, 165, 0, .2);
+      border-radius: var(--r2);
+      padding: 56px 44px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-box::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(240, 165, 0, .08), transparent 70%);
+    }
+
+    .cta-ring {
+      width: 88px;
+      height: 88px;
+      border-radius: 22px;
+      margin: 0 auto 30px;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      color: var(--navy);
+      box-shadow: 0 12px 40px rgba(240, 165, 0, .45);
+    }
+
+    .cta-box h3 {
+      font-size: 1.8rem;
+      font-weight: 900;
+      margin-bottom: 16px
+    }
+
+    .cta-box p {
+      color: var(--text);
+      margin-bottom: 36px;
+      font-size: .95rem
+    }
+
+    .cta-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 14px
+    }
+
+    .cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 17px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 1rem;
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-3px)
+    }
+
+    .cta-btn.gold-btn {
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--navy);
+      box-shadow: 0 6px 24px rgba(240, 165, 0, .35)
+    }
+
+    .cta-btn.gold-btn:hover {
+      box-shadow: 0 14px 40px rgba(240, 165, 0, .55)
+    }
+
+    .cta-btn.wa-btn {
+      background: linear-gradient(135deg, var(--green), var(--green2));
+      color: #fff;
+      box-shadow: 0 6px 24px rgba(37, 211, 102, .3)
+    }
+
+    .cta-btn.wa-btn:hover {
+      box-shadow: 0 14px 40px rgba(37, 211, 102, .5)
+    }
+
+    /* ─────────────────────────────────────────
+   FOOTER
+───────────────────────────────────────── */
+    footer {
+      background: var(--ink);
+      border-top: 1px solid rgba(255, 255, 255, .05);
+      padding: 64px 5% 36px;
+    }
+
+    .foot-grid {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2.2fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255, 255, 255, .06);
+    }
+
+    .foot-brand .logo-mark {
+      margin-bottom: 20px
+    }
+
+    .foot-brand h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 10px
+    }
+
+    .foot-brand p {
+      font-size: .875rem;
+      color: var(--muted);
+      max-width: 300px;
+      line-height: 1.7
+    }
+
+    .foot-col h4 {
+      font-size: .68rem;
+      color: var(--gold);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 22px
+    }
+
+    .foot-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px
+    }
+
+    .foot-col ul li a {
+      font-size: .875rem;
+      color: var(--muted);
+      transition: color .25s
+    }
+
+    .foot-col ul li a:hover {
+      color: var(--white)
+    }
+
+    .foot-bottom {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 32px;
+      font-size: .8rem;
+      color: var(--muted);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .foot-slogan {
+      color: var(--gold);
+      font-weight: 700
+    }
+
+    /* ─────────────────────────────────────────
+   FLOATING WHATSAPP
+───────────────────────────────────────── */
+    #f-wa {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 998;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--green), var(--green2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.9rem;
+      color: #fff;
+      box-shadow: 0 6px 30px rgba(37, 211, 102, .5);
+      transition: opacity .4s, transform .3s, box-shadow .3s;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    #f-wa.show {
+      opacity: 1;
+      pointer-events: auto
+    }
+
+    #f-wa:hover {
+      transform: scale(1.12);
+      box-shadow: 0 12px 46px rgba(37, 211, 102, .7)
+    }
+
+    #f-wa .pulse {
+      position: absolute;
+      inset: -8px;
+      border-radius: 50%;
+      border: 2px solid rgba(37, 211, 102, .5);
+      animation: pulse 2.2s ease infinite;
+    }
+
+    /* ─────────────────────────────────────────
+   ANIMATIONS
+───────────────────────────────────────── */
+    @keyframes fadeDown {
+      from {
+        opacity: 0;
+        transform: translateY(-16px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        opacity: .8
+      }
+
+      70% {
+        transform: scale(1.6);
+        opacity: 0
+      }
+
+      100% {
+        transform: scale(1.6);
+        opacity: 0
+      }
+    }
+
+    /* scroll-reveal */
+    .sr {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity .75s ease, transform .75s ease
+    }
+
+    .sr.on {
+      opacity: 1;
+      transform: translateY(0)
+    }
+
+    .sr-l {
+      opacity: 0;
+      transform: translateX(-36px);
+      transition: opacity .75s ease, transform .75s ease
+    }
+
+    .sr-l.on {
+      opacity: 1;
+      transform: translateX(0)
+    }
+
+    .sr-r {
+      opacity: 0;
+      transform: translateX(36px);
+      transition: opacity .75s ease, transform .75s ease
+    }
+
+    .sr-r.on {
+      opacity: 1;
+      transform: translateX(0)
+    }
+
+    /* stagger helper */
+    .d1 {
+      transition-delay: .05s
+    }
+
+    .d2 {
+      transition-delay: .12s
+    }
+
+    .d3 {
+      transition-delay: .19s
+    }
+
+    .d4 {
+      transition-delay: .26s
+    }
+
+    .d5 {
+      transition-delay: .33s
+    }
+
+    .d6 {
+      transition-delay: .40s
+    }
+
+    /* ─────────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────────── */
+    @media(max-width:1024px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 50px
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px
+      }
+
+      .foot-grid {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .foot-brand {
+        grid-column: 1/-1
+      }
+
+      .gal-strip {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 280px 280px
+      }
+
+      .svc-grid {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .adv-grid {
+        grid-template-columns: 1fr 1fr
+      }
+    }
+
+    @media(max-width:768px) {
+
+      .nav-links,
+      .nav-call {
+        display: none
+      }
+
+      .burger {
+        display: flex
+      }
+
+      .hero-content {
+        padding-bottom: 260px;
+      }
+
+      .hero-h1 {
+        font-size: clamp(2rem, 8vw, 3rem)
+      }
+
+      .hero-stats-inner {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .stat:nth-child(even) {
+        border-right: none;
+      }
+
+      .stat:nth-child(1),
+      .stat:nth-child(2) {
+        border-bottom: 1px solid rgba(255, 255, 255, .08);
+      }
+
+      .mosaic {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto
+      }
+
+      .mosaic-big {
+        grid-row: auto
+      }
+
+      .mosaic .mosaic-wrap {
+        height: 280px
+      }
+
+      .svc-grid {
+        grid-template-columns: 1fr
+      }
+
+      .adv-grid {
+        grid-template-columns: 1fr
+      }
+
+      .gal-strip {
+        grid-template-columns: 1fr;
+        grid-template-rows: unset
+      }
+
+      .gal-cell {
+        height: 250px
+      }
+
+      .foot-grid {
+        grid-template-columns: 1fr
+      }
+
+      .foot-bottom {
+        flex-direction: column;
+        text-align: center
+      }
+    }
+
+    @media(max-width:480px) {
+      .hero-actions {
+        flex-direction: column
+      }
+
+      .btn-gold,
+      .btn-wa {
+        justify-content: center
+      }
+
+      .hero-stats-inner {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .spec-list {
+        grid-template-columns: 1fr
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+  <header>
+    <nav id="nav">
+      <div class="nav-inner">
+        <div class="logo">
+          <div class="logo-mark">🏗</div>
+          <div class="logo-text">Ayza <span>Lift</span></div>
+        </div>
+        <div class="nav-links">
+          <a href="#services">Қызметтер</a>
+          <a href="#about">Автовышка</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#advantages">Артықшылықтар</a>
+          <a href="#contact">Байланыс</a>
+        </div>
+        <a href="tel:+77076465902" class="nav-call"><i class="fas fa-phone-alt"></i> Қоңырау шалу</a>
+        <div class="burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <nav id="drawer">
+    <a href="#services" class="dr-link">Қызметтер</a>
+    <a href="#about" class="dr-link">Автовышка</a>
+    <a href="#gallery" class="dr-link">Галерея</a>
+    <a href="#advantages" class="dr-link">Артықшылықтар</a>
+    <a href="#contact" class="dr-link">Байланыс</a>
+    <a href="tel:+77076465902" class="drawer-call">
+      <i class="fas fa-phone-alt"></i> 8 707 646 59 02
+    </a>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+  <section id="hero" role="banner">
+    <div class="hero-bg"></div>
+    <div class="hero-diagonal"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <i class="fas fa-hard-hat"></i>
+        Кәсіби биіктік жұмыстары
+      </div>
+      <h1 class="hero-h1">
+        Автовышка жалдау<br>
+        <em>Hyundai HD 78</em>
+      </h1>
+      <p class="hero-p">
+        Кез келген биіктіктегі жұмыстарды сенімді, жедел және қауіпсіз
+        орындаймыз. Тәжірибелі жүргізуші, заманауи жабдық, тәулік бойы дайынбыз.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:+77076465902" class="btn-gold" id="hero-call">
+          <i class="fas fa-phone-alt"></i> Қоңырау шалу
+        </a>
+        <a href="https://wa.me/+77076465902?text=Сәлем!%20Автовышка%20жалдау%20туралы%20сұрайын." target="_blank"
+          class="btn-wa" id="hero-wa">
+          <i class="fab fa-whatsapp"></i> WhatsApp-та жазу
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hero-stats-inner">
+        <div class="stat">
+          <div class="stat-n">24-28м</div>
+          <div class="stat-l">Жұмыс биіктігі</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">24/7</div>
+          <div class="stat-l">Тәулік бойы қызмет</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">360°</div>
+          <div class="stat-l">Платформа айналымы</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">300кг</div>
+          <div class="stat-l">Жүктеме шегі</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+     SERVICES
+══════════════════════════════════════ -->
+  <section id="services" class="section svc-bg">
+    <div class="container">
+      <div class="section-center">
+        <div class="eyebrow sr"><i class="fas fa-cogs"></i> Біздің қызметтер</div>
+        <h2 class="section-h2 sr">Қандай жұмыстарды орындаймыз?</h2>
+        <p class="section-lead sr">Кез келген күрделіліктегі биіктік жұмыстары — жедел, сапалы, қауіпсіз.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-item sr d1">
+          <div class="svc-num">01</div>
+          <div class="svc-icon"><i class="fas fa-arrow-up"></i></div>
+          <h3>Биіктікке шығу жұмыстары</h3>
+          <p>Жерден жеткізуге қиын биіктіктерге — платформа арқылы қауіпсіз және жедел шығу.</p>
+        </div>
+        <div class="svc-item sr d2">
+          <div class="svc-num">02</div>
+          <div class="svc-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Электр желілерін тарту</h3>
+          <p>Жоғары және төмен вольтты желілерді монтаждау, жөндеу және қосу жұмыстары.</p>
+        </div>
+        <div class="svc-item sr d3">
+          <div class="svc-num">03</div>
+          <div class="svc-icon"><i class="fas fa-paint-roller"></i></div>
+          <h3>Ғимарат сырлау / жөндеу</h3>
+          <p>Биік ғимараттардың сыртқы қабырғасын сырлау, жылуоқшаулау және жөндеу.</p>
+        </div>
+        <div class="svc-item sr d4">
+          <div class="svc-num">04</div>
+          <div class="svc-icon"><i class="fas fa-lightbulb"></i></div>
+          <h3>Жарықтандыру монтажы</h3>
+          <p>Көше шамдары, жарнама тақталары, LED жарықтар — орнату және жөндеу.</p>
+        </div>
+        <div class="svc-item sr d5">
+          <div class="svc-num">05</div>
+          <div class="svc-icon"><i class="fas fa-tree"></i></div>
+          <h3>Ағаш кесу / абаттандыру</h3>
+          <p>Биік ағаштарды қауіпсіз кесу, бұтақтарды жинау, аумақты тазалау.</p>
+        </div>
+        <div class="svc-item sr d6">
+          <div class="svc-num">06</div>
+          <div class="svc-icon"><i class="fas fa-tools"></i></div>
+          <h3>Өзге де биіктік жұмыстары</h3>
+          <p>Вентиляция, жабын, конструкция монтажы — кез келген тапсырма орындалады.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+     ABOUT / SPECS
+══════════════════════════════════════ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Left: text + specs -->
+        <div class="sr-l">
+          <div class="eyebrow"><i class="fas fa-truck-monster"></i> Техника туралы</div>
+          <h2 class="section-h2">Hyundai HD 78 —<br>Сенімді серіктес</h2>
+          <p style="color:var(--text);font-size:.95rem;line-height:1.75;max-width:480px">
+            Жоғары сапалы Hyundai HD 78 моделіндегі заманауи автовышка.
+            Қауіпсіздік жүйелері, кең жұмыс платформасы және тәжірибелі жүргізуші —
+            барлық биіктік жұмыстары үшін оңтайлы таңдау.
+          </p>
+          <div class="spec-list">
+            <div class="spec-box">
+              <div class="spec-v">18–22м</div>
+              <div class="spec-k">Жұмыс биіктігі</div>
+            </div>
+            <div class="spec-box">
+              <div class="spec-v">7.5м</div>
+              <div class="spec-k">Жұмыс ені</div>
+            </div>
+            <div class="spec-box">
+              <div class="spec-v">250кг</div>
+              <div class="spec-k">Платформа жүктемесі</div>
+            </div>
+            <div class="spec-box">
+              <div class="spec-v">360°</div>
+              <div class="spec-k">Айналым бұрышы</div>
+            </div>
+            <div class="spec-box">
+              <div class="spec-v">Hyundai</div>
+              <div class="spec-k">Шасси маркасы</div>
+            </div>
+            <div class="spec-box">
+              <div class="spec-v">HD 78</div>
+              <div class="spec-k">Модель</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: photo mosaic FIXED -->
+        <div class="sr-r">
+          <div class="mosaic">
+            <!-- Big photo left -->
+            <div class="mosaic-wrap mosaic-big">
+              <img src="fleet.jpg" alt="Автовышка паркі — Hyundai HD 78" loading="lazy" />
+              <div class="mosaic-cap">Автовышка паркі</div>
+            </div>
+            <!-- Two stacked right -->
+            <div class="mosaic-wrap">
+              <img src="truck.jpg" alt="Hyundai HD 78 автовышкасы" loading="lazy" />
+              <div class="mosaic-cap">Гаражда дайын</div>
+            </div>
+            <div class="mosaic-wrap">
+              <img src="driver.jpg" alt="Кәсіби жүргізуші" loading="lazy" />
+              <div class="mosaic-cap">Кәсіби жүргізуші</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+     GALLERY
+══════════════════════════════════════ -->
+  <section id="gallery" class="section gal-bg">
+    <div class="container">
+      <div class="section-center">
+        <div class="eyebrow sr"><i class="fas fa-images"></i> Фото галерея</div>
+        <h2 class="section-h2 sr">Біздің техника</h2>
+        <p class="section-lead sr">Нақты суреттер — сапамыз бен техникамыздың айғағы.</p>
+      </div>
+      <div class="gal-strip sr">
+        <div class="gal-cell">
+          <img src="fleet.jpg" alt="Автовышка паркі" loading="lazy" />
+          <div class="gal-label">Автовышка паркі</div>
+        </div>
+        <div class="gal-cell">
+          <img src="truck.jpg" alt="Hyundai HD 78" loading="lazy" />
+          <div class="gal-label">HD 78 — гаражда</div>
+        </div>
+        <div class="gal-cell">
+          <img src="driver.jpg" alt="Жүргізуші" loading="lazy" style="object-position:center 15%" />
+          <div class="gal-label">Кәсіби жүргізуші</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+     ADVANTAGES
+══════════════════════════════════════ -->
+  <section id="advantages" class="section adv-bg">
+    <div class="container">
+      <div class="section-center">
+        <div class="eyebrow sr"><i class="fas fa-star"></i> Неліктен біз?</div>
+        <h2 class="section-h2 sr">Біздің артықшылықтарымыз</h2>
+        <p class="section-lead sr">Клиенттер бізге тағы оралатын себептері — сапа, жедділік, адалдық.</p>
+      </div>
+      <div class="adv-grid">
+        <div class="adv-card sr d1">
+          <div class="adv-ico"><i class="fas fa-user-tie"></i></div>
+          <h3>Тәжірибелі жүргізуші</h3>
+          <p>Кәсіби, сертификатталған жүргізуші. Барлық жұмыс қауіпсіздік ережелерін сақтай отырып орындалады.</p>
+        </div>
+        <div class="adv-card sr d2">
+          <div class="adv-ico"><i class="fas fa-bolt"></i></div>
+          <h3>Жедел жауап</h3>
+          <p>Өтінішіңізге 15 минут ішінде жауап береміз. Жедел шығу — біздің басты ұстанымымыз.</p>
+        </div>
+        <div class="adv-card sr d3">
+          <div class="adv-ico"><i class="fas fa-tag"></i></div>
+          <h3>Қолжетімді баға</h3>
+          <p>Нарықтағы ең бәсекелес бағамен жұмыс жасаймыз. Жасырын төлем жоқ, алдын ала есеп береміз.</p>
+        </div>
+        <div class="adv-card sr d4">
+          <div class="adv-ico"><i class="fas fa-clock"></i></div>
+          <h3>Тәулік бойы қызмет</h3>
+          <p>Апта күндері, демалыс, мереке — кез келген уақытта хабарласыңыз, дайырмыз.</p>
+        </div>
+        <div class="adv-card sr d5">
+          <div class="adv-ico"><i class="fas fa-shield-alt"></i></div>
+          <h3>Толық қауіпсіздік</h3>
+          <p>Жабдықтың барлық қауіпсіздік жүйелері жұмыс істейді. Техпаспорт пен сертификаттар бар.</p>
+        </div>
+        <div class="adv-card sr d6">
+          <div class="adv-ico"><i class="fas fa-map-marker-alt"></i></div>
+          <h3>Кез келген нүктеге шығу</h3>
+          <p>Қала ішінде де, ауылда да — тапсырмаңыз болса, біз жетеміз.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+     CONTACT
+══════════════════════════════════════ -->
+  <section id="contact" class="section cta-bg">
+    <div class="container">
+      <div class="section-center">
+        <div class="eyebrow sr"><i class="fas fa-headset"></i> Байланыс</div>
+        <h2 class="section-h2 sr">Бізге хабарласыңыз</h2>
+        <p class="section-lead sr">Тегін консультация, баға сұрау немесе жұмыс брондау — осы арқылы байланысыңыз.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-items">
+          <a href="tel:+77076465902" class="c-card sr d1" id="card-phone">
+            <div class="c-ico ico-phn"><i class="fas fa-phone-alt"></i></div>
+            <div class="c-info">
+              <h4>Телефон</h4>
+              <p>8 707 646 59 02</p>
+            </div>
+            <i class="fas fa-chevron-right" style="margin-left:auto;color:var(--muted)"></i>
+          </a>
+          <a href="https://wa.me/+77076465902?text=Сәлем!%20Автовышка%20жалдау%20туралы%20сұрайын." target="_blank"
+            class="c-card wa-c sr d2" id="card-wa">
+            <div class="c-ico ico-wa"><i class="fab fa-whatsapp"></i></div>
+            <div class="c-info">
+              <h4>WhatsApp</h4>
+              <p>8 707 646 59 02</p>
+            </div>
+            <i class="fas fa-chevron-right" style="margin-left:auto;color:var(--muted)"></i>
+          </a>
+          <a href="https://instagram.com/erkebulankizi_ayza" target="_blank" class="c-card ig-c sr d3" id="card-ig">
+            <div class="c-ico ico-ig"><i class="fab fa-instagram"></i></div>
+            <div class="c-info">
+              <h4>Instagram</h4>
+              <p>@erkebulankizi_ayza</p>
+            </div>
+            <i class="fas fa-chevron-right" style="margin-left:auto;color:var(--muted)"></i>
+          </a>
+          <div class="c-card sr d4" style="cursor:default">
+            <div class="c-ico ico-clk"><i class="fas fa-clock"></i></div>
+            <div class="c-info">
+              <h4>Жұмыс уақыты</h4>
+              <p>Тәулік бойы, аптасына 7 күн</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-box sr-r">
+          <div class="cta-ring"><i class="fas fa-headset"></i></div>
+          <h3>Дәл қазір байланысыңыз!</h3>
+          <p>Биіктік жұмыстарын брондаңыз немесе тегін кеңес алыңыз.</p>
+          <div class="cta-btns">
+            <a href="tel:+77076465902" class="cta-btn gold-btn" id="bigcta-phone">
+              <i class="fas fa-phone-alt"></i> Қоңырау шалу
+            </a>
+            <a href="https://wa.me/+77076465902?text=Сәлем!%20Автовышка%20жалдау%20туралы%20сұрайын." target="_blank"
+              class="cta-btn wa-btn" id="bigcta-wa">
+              <i class="fab fa-whatsapp"></i> WhatsApp-та жазу
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+  <footer>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo-mark">🏗</div>
+        <h3>Ayza Lift — Автовышка жалдау</h3>
+        <p>Hyundai HD 78 автовышкасымен кез келген биіктік жұмысын сенімді және қауіпсіз орындаймыз. Тәулік бойы, апта
+          бойы.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Бөлімдер</h4>
+        <ul>
+          <li><a href="#services">Қызметтер</a></li>
+          <li><a href="#about">Автовышка</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#advantages">Артықшылықтар</a></li>
+          <li><a href="#contact">Байланыс</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Байланыс</h4>
+        <ul>
+          <li><a href="tel:+77076465902"><i class="fas fa-phone" style="color:var(--gold);width:16px"></i> 8 707 646 59
+              02</a></li>
+          <li><a href="https://wa.me/+77076465902" target="_blank"><i class="fab fa-whatsapp"
+                style="color:#25d366;width:16px"></i> WhatsApp</a></li>
+          <li><a href="https://instagram.com/erkebulankizi_ayza" target="_blank"><i class="fab fa-instagram"
+                style="color:#c13584;width:16px"></i> @erkebulankizi_ayza</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2025 Ayza Lift. Барлық құқықтар қорғалған.</span>
+      <span class="foot-slogan">🚀 Биікке шығамыз — сіздің тапсырмаңызбен!</span>
+    </div>
+  </footer>
+
+  <!-- FLOATING WA -->
+  <a href="https://wa.me/+77076465902?text=Сәлем!%20Автовышка%20жалдау%20туралы%20сұрайын." target="_blank" id="f-wa"
+    title="WhatsApp" aria-label="WhatsApp арқылы жазу">
+    <div class="pulse"></div>
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- ══════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════ -->
+  <script>
+    /* Navbar */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('stuck', window.scrollY > 60);
+      document.getElementById('f-wa').classList.toggle('show', window.scrollY > 300);
+    }, { passive: true });
+
+    /* Burger */
+    const burger = document.getElementById('burger');
+    const drawer = document.getElementById('drawer');
+    let drawerOpen = false;
+    function toggleDrawer(force) {
+      drawerOpen = force !== undefined ? force : !drawerOpen;
+      if (drawerOpen) {
+        drawer.classList.add('open');
+        drawer.style.display = 'flex';
+      } else {
+        drawer.classList.remove('open');
+        setTimeout(() => { if (!drawerOpen) drawer.style.display = 'none'; }, 400);
+      }
+    }
+    burger.addEventListener('click', () => toggleDrawer());
+    document.querySelectorAll('.dr-link').forEach(l => {
+      l.addEventListener('click', () => toggleDrawer(false));
+    });
+
+    /* Scroll reveal */
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('on');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: .1, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.sr,.sr-l,.sr-r').forEach(el => io.observe(el));
+
+    /* Smooth anchor scroll */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+
+    /* Hero parallax */
+    const heroBg = document.querySelector('.hero-bg');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY < window.innerHeight * 1.2) {
+        heroBg.style.transform = `translateY(${window.scrollY * 0.28}px)`;
+      }
+    }, { passive: true });
+  </script>
+</body>
+
+</html>
